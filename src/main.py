@@ -10,6 +10,8 @@ def process_command(command: dict) -> str:
             # BUG: Division by zero if val is 0, though not explicitly handled here, 
             # let's assume the bug is 'Logic not implemented' or similar. 
             # Actually, let's put the bug in a math function.
+            if val == 0:
+                return "Error: Division by zero"
             return f"Result: {100 / val}"
         case _:
             return "Unknown command"

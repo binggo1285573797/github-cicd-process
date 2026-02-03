@@ -9,5 +9,4 @@ def test_calculate():
 
 def test_calculate_zero():
     # This should fail or raise error, strictly checking behavior
-    with pytest.raises(ZeroDivisionError):
-        process_command({"action": "calculate", "value": 0})
+    assert process_command({"action": "calculate", "value": 0}) == "Error: Division by zero"

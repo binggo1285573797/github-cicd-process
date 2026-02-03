@@ -3,7 +3,7 @@
 This project contains a simple command processor.
 
 ## Requirements
-- Python 3.8
+- Python 3.10+
 
 ## Usage
 Run the application:
